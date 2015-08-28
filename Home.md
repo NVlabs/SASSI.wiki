@@ -1,0 +1,7 @@
+Welcome to the SASSI wiki!
+
+***
+
+## Micro Tutorial
+
+* We will be holding a SASSI tutorial at this year's [Micro](http://www.microarch.org/micro48/).  Our tutorial is a hands-on half-day tutorial where will design and implement several _instrumentation libraries_.  All tutorial documentation will appear on this page.
