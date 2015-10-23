@@ -10,12 +10,14 @@ We will continue to add tutorial material to this page before the tutorial in De
 
 1.	Introduction (1 hour)
    *  	Introduction to SASSI instrumentation tool
-   *	Interactive session: setting up our environment, basic SASSI use
+   *	Interactive session: 
+        * Setting up our environment
+        * Basic SASSI use
    *	break
 2.	SASSI analysis I (1 hour)
    *	Control Flow analysis
    *	Memory analysis 
-   *	Interactive sesstion
+   *	Interactive session
    *	break
 3.	SASSI analysis II (1 hour)
    *	Basic Block
