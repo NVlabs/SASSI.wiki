@@ -31,5 +31,5 @@ We will continue to add tutorial material to this page before the tutorial in De
 5.	Q/A (1/2 hour)
 
 **Instructors**:
-* Danny Johnson (NVIDIA Research)
 * Mark Stephenson (NVIDIA Research).  Mark Stephenson joined NVIDIA in February 2014.  He is primarily interested in program analysis and code generation.  Before joining NVIDIA, Mark spent time at IBM Research, and the Massachusetts Institute of Technology, where he earned his PhD in 2006.
+* Daniel R. Johnson (NVIDIA Research). Danny joined NVIDIA Research in 2012. He earned his PhD at the University of Illinois in 2012.
